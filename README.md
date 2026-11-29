@@ -15,7 +15,7 @@ Evaluate NASA POWER-derived estimates of aridity across Ghana and investigate wh
 
 ## Published finding
 
-The study reports an improved coefficient of determination of R² = 0.87 after bias correction. This value is reported from the published article, not recalculated by this repository.
+The study reports an increase in R² from 0.69 to 0.87 for aridity estimates compared with station-based estimates after bias correction. This value is reported from the published article, not recalculated by this repository.
 
 ## Publication
 
@@ -23,6 +23,10 @@ Asilevi, P. J., Dogbey, F., Boakye, P., et al. (2024). Bias-corrected NASA data 
 
 - [Version of record](https://doi.org/10.1016/j.ejrh.2023.101610)
 - [University of Ghana institutional repository](https://ugspace.ug.edu.gh/items/532aea57-ec10-441c-a4ac-7b752efe8d6b)
+
+## Research contribution
+
+The published CRediT statement credits David Kofi Peprah with data curation and visualization. A separate author-contributions paragraph in the same article also lists D. K. P. under manuscript review and editing. The specific datasets and figures attributable to him remain to be confirmed. [Published article record](https://ugspace.ug.edu.gh/items/532aea57-ec10-441c-a4ac-7b752efe8d6b)
 
 ## Research materials and reproducibility
 
